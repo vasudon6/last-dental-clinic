@@ -1,0 +1,49 @@
+{
+  "collections": [
+    {
+      "name": "bookings",
+      "description": "Stores appointment bookings",
+      "schema": {
+        "name": "string",
+        "phone": "string",
+        "email": "string",
+        "service": "string",
+        "type": "string",
+        "date": "string",
+        "time": "string",
+        "message": "string",
+        "status": "string",
+        "createdAt": "string"
+      },
+      "readAccess": "admin_only",
+      "writeAccess": "create_public_update_admin"
+    },
+    {
+      "name": "queries",
+      "description": "Stores user contact queries",
+      "schema": {
+        "name": "string",
+        "email": "string",
+        "message": "string",
+        "createdAt": "string"
+      },
+      "readAccess": "admin_only",
+      "writeAccess": "create_public"
+    },
+    {
+      "name": "settings",
+      "description": "Stores app data like doctors, services, transformations, reviews, etc.",
+      "schema": {
+        "transformations": "array",
+        "reviews": "array",
+        "generalImages": "array",
+        "doctors": "array",
+        "services": "array",
+        "aiApiKey": "string",
+        "clinicContext": "string"
+      },
+      "readAccess": "admin_or_public",
+      "writeAccess": "admin_only"
+    }
+  ]
+}
